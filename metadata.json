@@ -1,0 +1,6 @@
+{
+  "name": "Wowkart",
+  "description": "Wowkart - E-Commerce platform with dynamic catalog, role-based access control, product & order management, and responsive Material UI interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
